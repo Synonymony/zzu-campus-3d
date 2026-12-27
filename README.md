@@ -1,12 +1,66 @@
-# 郑州大学主校区三维模型
+![郑州大学主校区全景，东门、图书馆、钟楼与本源体育场沿画面中轴依次展开](./images/campus.jpg)
 
-**Zhengzhou University · Main Campus**　/　郑州高新区 · 长椿路
+<h1 align="center">郑州大学主校区三维模型</h1>
+<p align="center">Zhengzhou University · Main Campus in 3D</p>
 
-从东门穿过启明广场，沿图书馆、钟楼和核心教学区走到眉湖。模型还包括南门与五星广场、厚山、教学组团、学生生活区、运动场和部分校外街区。
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Synonymony/zzu-campus-3d/main/zzu-campus.glb"><strong>下载 GLB · 59.3 MB</strong></a>
+  &emsp;·&emsp;
+  <a href="https://raw.githubusercontent.com/Synonymony/zzu-campus-3d/main/main-campus.bin">下载 MHU4 · 50.7 MB</a>
+  &emsp;·&emsp;
+  <a href="#如何打开">打开模型</a>
+</p>
 
-[下载通用模型 GLB · 59.3 MB](https://raw.githubusercontent.com/Synonymony/zzu-campus-3d/main/zzu-campus.glb)　·　[下载原生网格 MHU4 · 50.7 MB](https://raw.githubusercontent.com/Synonymony/zzu-campus-3d/main/main-campus.bin)
+从长椿路的东门向西望，校名石、启明广场、图书馆和钟楼连成一线。越过红砖教学楼和眉湖，远处是本源体育场的白色看台。
 
-![午后主校区鸟瞰，画面右侧是图书馆和钟楼，左上方是本源体育场](images/campus.jpg)
+![沿东门中轴俯瞰启明广场、图书馆、钟楼与本源体育场](./images/axis.jpg)
+
+## 校园掠影
+
+以下画面来自原生三维预览，点击图片可查看大图。
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="./images/east.jpg"><img src="./images/east.jpg" width="100%" alt="东门门楼与门内的校名石"></a><br>
+      <strong>东门</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="./images/south.jpg"><img src="./images/south.jpg" width="100%" alt="从南门望向五星广场和综合管理中心"></a><br>
+      <strong>南门</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="./images/library.jpg"><img src="./images/library.jpg" width="100%" alt="从东门上空斜望启明广场和图书馆"></a><br>
+      <strong>启明广场</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="./images/tower.jpg"><img src="./images/tower.jpg" width="100%" alt="钟楼与元和广场的放射状铺装"></a><br>
+      <strong>元和广场</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="./images/shore.jpg"><img src="./images/shore.jpg" width="100%" alt="眉湖东岸林荫道与核心教学区"></a><br>
+      <strong>眉湖东岸</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="./images/plaza.jpg"><img src="./images/plaza.jpg" width="100%" alt="旗台、水池与综合管理中心"></a><br>
+      <strong>五星广场</strong>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="./images/stadium.jpg"><img src="./images/stadium.jpg" width="100%" alt="本源体育场和周边运动场地"></a><br>
+      <strong>本源体育场</strong>
+    </td>
+    <td width="50%" align="center">
+      <a href="./images/dorm.jpg"><img src="./images/dorm.jpg" width="100%" alt="菊园宿舍的折线形楼体与端部退台"></a><br>
+      <strong>菊园</strong>
+    </td>
+  </tr>
+</table>
 
 ## 如何打开
 
@@ -17,21 +71,7 @@
 | [zzu-campus.glb](./zzu-campus.glb) | 通用三维场景 | 以米为单位，Y 轴向上，东为 +X，北为 −Z。建筑和地面按空间分块，植被按树型分组。颜色来自顶点色和材质，无需额外纹理文件。 |
 | [main-campus.bin](./main-campus.bin) | 原生渲染数据 | 自定义 MHU4 小端格式，含 2,819,637 个静态顶点、1,808,574 个三角面和 16,476 条植被记录。需要配套渲染器，无法当作普通 glTF 缓冲区打开。 |
 
-### 通用模型预览
-
-下图为 Three.js 直接加载 GLB 的效果。文件保留了植被的位置、朝向、高度和六类树型，使用航拍级网格。窗面反射、水波、细叶、天空和实时光影由原生渲染器计算，外部查看器中的效果随光源和环境而变。
-
-![Three.js 加载 GLB 的校园俯瞰](images/glb.jpg)
-
-## 原生渲染画面
-
-![从东门外沿中轴望向校名石和图书馆](images/axis.jpg)
-
-| 五星广场与综合管理中心 | 眉湖与核心教学区 |
-| --- | --- |
-| ![五星广场草坪、华灯和行政楼](images/plaza.jpg) | ![眉湖岸线和教学楼](images/shore.jpg) |
-| **荷园生活区** | **菊园折楼** |
-| ![荷园两座餐厅及中间的生活服务楼](images/heyuan.jpg) | ![菊园折线形宿舍及端部退台](images/dorm.jpg) |
+GLB 保留了植被的位置、朝向、高度和六类树型，使用航拍级网格。窗面反射、水波、细叶、天空和实时光影由原生渲染器计算。外部查看器中的效果会随光源和环境变化。
 
 ## 资料和精度
 
