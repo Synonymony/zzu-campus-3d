@@ -4,9 +4,9 @@
 <p align="center">Zhengzhou University · Main Campus in 3D</p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/Synonymony/zzu-campus-3d/main/zzu-campus.glb"><strong>下载 GLB · 59.3 MB</strong></a>
+  <a href="https://raw.githubusercontent.com/Synonymony/zzu-campus-3d/main/zzu-campus.glb"><strong>下载 GLB · 93.9 MB</strong></a>
   &emsp;·&emsp;
-  <a href="https://raw.githubusercontent.com/Synonymony/zzu-campus-3d/main/main-campus.bin">下载 MHU4 · 50.7 MB</a>
+  <a href="https://raw.githubusercontent.com/Synonymony/zzu-campus-3d/main/main-campus.bin">下载 MHU4 · 81.5 MB</a>
   &emsp;·&emsp;
   <a href="#如何打开">打开模型</a>
 </p>
@@ -69,7 +69,9 @@
 | 文件 | 用途 | 内容 |
 | --- | --- | --- |
 | [zzu-campus.glb](./zzu-campus.glb) | 通用三维场景 | 以米为单位，Y 轴向上，东为 +X，北为 −Z。建筑和地面按空间分块，植被按树型分组。颜色来自顶点色和材质，无需额外纹理文件。 |
-| [main-campus.bin](./main-campus.bin) | 原生渲染数据 | 自定义 MHU4 小端格式，含 2,819,637 个静态顶点、1,808,574 个三角面和 16,476 条植被记录。需要配套渲染器，无法当作普通 glTF 缓冲区打开。 |
+| [main-campus.bin](./main-campus.bin) | 原生渲染数据 | 自定义 MHU4 小端格式，含 4,492,418 个静态顶点、2,956,161 个三角面和 23,081 条植被记录。需要配套渲染器，无法当作普通 glTF 缓冲区打开。 |
+
+本页十张图片均由原生渲染器在「晴天·光影」模式下拍摄。
 
 GLB 保留了植被的位置、朝向、高度和六类树型，使用航拍级网格。窗面反射、水波、细叶、天空和实时光影由原生渲染器计算。外部查看器中的效果会随光源和环境变化。
 
@@ -83,7 +85,7 @@ GLB 保留了植被的位置、朝向、高度和六类树型，使用航拍级�
 <summary>文件校验值（SHA-256）</summary>
 
 ```text
-37956abc8bb0be785dabc26dae14918a0fbecca7d408f9b983ef322ed961689e  zzu-campus.glb
-7ffdd6340d5efa6059afb7afe9a8008b414de07c223db3cf796825860b52d58c  main-campus.bin
+04acf3b292d00b2ebc97373ca659d0558448b49231fffdf60bec1bba48e36eca  zzu-campus.glb
+ad8a8deb6cdc90d6ddef5f2bf1a0b1973012f693c55477109bd9840d649182f8  main-campus.bin
 ```
 </details>
